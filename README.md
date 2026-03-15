@@ -6,7 +6,7 @@ An intelligent multi-agent system that monitors **market conditions and internal
 https://huggingface.co/spaces/Soumya79/AI_PROJECT_RISK_MANAGEMENT_System
 
 🔗 **GitHub Repository:**  
-https://github.com/soumadipchangder/AI-Powered-IT-Project-Risk-Management-System
+https://github.com/Srestha-Chakraborty/AI-Powered-IT-Project-Risk-Management-System
 
 ---
 
